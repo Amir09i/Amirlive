@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07110f">
+  <title>AMIR GAMING | Road to 1K</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="stage">
+    <div class="grid"></div>
+    <header class="top">
+      <div class="brand-mark">AG<span> //</span></div>
+      <div class="brand-copy">
+        <div class="eyebrow">LIVE CHANNEL MILESTONE</div>
+        <div class="brand-name">AMIR <b>GAMING</b></div>
+      </div>
+      <div class="live"><i></i> LIVE COUNT</div>
+    </header>
+
+    <section class="center">
+      <div class="overline">THE ROAD TO</div>
+      <h1>1,000 <span>SUBSCRIBERS</span></h1>
+      <div class="count-wrap">
+        <div class="count-label">CURRENT SUBSCRIBERS</div>
+        <div id="count" class="count">---</div>
+        <div id="status" class="status">CONNECT YOUR CHANNEL DATA</div>
+      </div>
+      <div class="progress-head">
+        <span>MISSION PROGRESS</span>
+        <strong id="percent">0%</strong>
+      </div>
+      <div class="progress-track"><div id="progress" class="progress-fill"></div></div>
+      <div class="progress-foot"><span id="remaining">1,000 TO GO</span><span>TARGET: 1,000</span></div>
+    </section>
+
+    <footer class="bottom">
+      <div class="bottom-line"></div>
+      <div>ONE COMMUNITY. ONE MILESTONE.</div>
+      <div class="handle">@AMIR09I</div>
+    </footer>
+  </main>
+
+  <button id="settingsBtn" class="settings-button" aria-label="Settings">⚙</button>
+  <dialog id="settings">
+    <form method="dialog" id="settingsForm">
+      <div class="dialog-head"><div><small>CHANNEL CONNECTION</small><h2>SETUP</h2></div><button class="close" value="cancel" aria-label="Close">×</button></div>
+      <label for="apiKey">YouTube Data API key</label>
+      <input id="apiKey" type="password" placeholder="Paste your API key" autocomplete="off">
+      <p class="hint">The key is saved only in this browser. Restrict it to YouTube Data API and your website domain in Google Cloud.</p>
+      <label for="target">Subscriber goal</label>
+      <input id="target" type="number" min="1" value="1000">
+      <div class="actions">
+        <button type="button" id="refreshBtn" class="secondary">REFRESH NOW</button>
+        <button type="submit" class="primary">SAVE SETTINGS</button>
+      </div>
+      <p id="settingsMessage" class="hint"></p>
+    </form>
+  </dialog>
+  <script src="app.js"></script>
+</body>
+</html>
